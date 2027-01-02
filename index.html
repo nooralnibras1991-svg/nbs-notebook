@@ -166,7 +166,7 @@ const st={text:{},img:{},color:null,front:null};
 const PW=MOB?1000:1340,PH=MOB?1419:1901;const markI=new Image();markI.src=TEX.mark;
 function lined(n,bare){const c=document.createElement('canvas');c.width=PW;c.height=PH;const x=c.getContext('2d'),u=PW/148;
   const g=x.createLinearGradient(0,0,PW,PH);g.addColorStop(0,'#fdf6ec');g.addColorStop(.6,'#fbf1e5');g.addColorStop(1,'#f8eadb');x.fillStyle=g;x.fillRect(0,0,PW,PH);
-  if(markI.complete&&markI.naturalWidth){x.globalAlpha=.045;const mr=markI.naturalHeight/markI.naturalWidth;x.drawImage(markI,PW/2-36*u,PH/2-36*u*mr,72*u,72*u*mr);x.globalAlpha=1;x.drawImage(markI,n%2?12*u:126*u,10.5*u,10*u,10*u*mr)}
+  if(markI.complete&&markI.naturalWidth){x.globalAlpha=.045;const mr=markI.naturalHeight/markI.naturalWidth;x.drawImage(markI,PW/2-36*u,PH/2-36*u*mr,72*u,72*u*mr);x.globalAlpha=1}
   x.textBaseline='alphabetic';
   const y0=32,st0=8,N=20;x.strokeStyle='#a9cbc5';x.lineWidth=.22*u;for(let i=0;i<N;i++){x.beginPath();x.moveTo(12*u,(y0+i*st0)*u);x.lineTo(136*u,(y0+i*st0)*u);x.stroke()}
   /* أسفل الصفحة: الاسم بس، الفردية عربي والزوجية إنكليزي */
